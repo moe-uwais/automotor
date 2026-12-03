@@ -1,0 +1,241 @@
+html{
+    width: 100%;
+    margin: 0;
+}
+
+body{
+    width: 100%;
+    margin: 0;
+    background-color:#050505;
+    color:#e5e4e2;
+    font-family: Arial, sans-serif;
+}
+
+#tabs-top{
+    height: 180px;
+    display: flex;
+    align-items: center;
+}
+
+#tabs-top > img:first-child{
+    width:140px;
+    height:180px;
+    flex-shrink: 0;
+}
+
+.search-box{
+    display: flex;
+    align-items: center;
+    height: 50px;
+    width: 400px;
+    border: 2px solid #8c6b2f;
+    border-radius: 10px;
+    background-color: #050505;
+    margin-left: 360px;
+}
+
+.search-box button{
+    width: 50px;
+    height: 46px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 0;
+    border-right: 1px solid #8c6b2f;
+    background: transparent;
+    cursor: pointer;
+}
+
+.search-box button img{
+    width: 24px;
+    height: 24px;
+}
+
+#tabs-top ul{
+    list-style: none;
+    margin: 0;
+    margin-left: auto;
+    padding: 10px;
+    display: flex;
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: #e5e4e2;
+    padding: 30px;
+}
+
+a :hover{
+    color:#8c6b2f;
+}
+
+hr{
+    clear: both;
+    width: 100%;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid #8c6b2f;
+}
+
+#main-home img{
+    border-radius: 10px;
+    width: 1000px;
+    height: 700px;
+    display: block;
+    margin: 20px auto;
+}
+
+#home-info ul{
+    list-style: none;
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    
+}
+
+#home-info h3{
+    text-transform: uppercase;
+    font-size: 30px;
+    letter-spacing: 1px;
+
+    color: #8c6b2f;
+    margin: 40px ;
+}
+
+#home-info p{
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    color: #f5f2ea;
+    text-transform: uppercase;
+    margin: 40px ;
+}
+
+#footer{
+    width: 100%;
+    height: 100px;
+    background-color: #8c6b2f;
+    color: #e5e4e2;
+    text-align: center;
+    line-height: 50px;
+}
+
+#footer img{
+    width: 30px;
+    height: 30px;
+    background-color: #8c6b2f;
+
+}
+
+#footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #8c6b2f;
+}
+
+#search{
+    margin: 0;
+    height: 46px;
+    width: 346px;
+    padding: 0 12px;
+    color: #8c6b2f;
+    background-color: #050505;
+    text-transform: uppercase;
+    text-align: center;
+    border: 0;
+    outline: 0;
+    font-size: 20px;
+}
+
+option{
+    background-color: #050505;
+    color: #8c6b2f;
+}
+
+
+.vehicles{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    width: min(1200px, calc(100% - 40px));
+    margin: 40px auto;
+    color: #e5e4e2;
+}
+
+.vehicles-box{
+    width: 100%;
+    height: 280px;
+    box-sizing: border-box;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.vehicles-box img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 2px solid #8c6b2f;
+}
+
+.card{
+    width: 100%;
+    height: 420px;
+    box-sizing: border-box;
+    background-color: #171717;
+    border: 2px solid #8c6b2f;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card h3,
+.card h2{
+    text-align: center;
+    margin: 8px 20px;
+}
+
+.card h3{
+    font-size: 20px;
+}
+
+.card h2{
+    font-size: 30px;
+}
+
+.car-logo{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto 0;
+}
+
+.car-logo img{
+    max-width: 750px;
+    max-height: 200px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 2px solid #8c6b2f;
+}
+
+.main-pic img{
+    width: 1000px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto 0;
+    border:#8c6b2f 5px solid;
+    border-radius: 10px;
+}
